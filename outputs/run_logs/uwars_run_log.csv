@@ -1,0 +1,4 @@
+run_timestamp,threshold_hours,total_vessels,unseen_vessels,seen_vessels,unseen_percentage,alerts_path,kpi_path,dashboard_path
+2025-11-18T19:10:44Z,24,615,608,7,98.86,outputs\alerts\uwars_alerts_20251118_191044.csv,outputs\kpi\uwars_kpi_20251118_191044.json,outputs\dashboard\uwars_dashboard_20251118_191044.png
+2025-11-18T20:51:09Z,24,615,610,5,99.19,outputs\alerts\uwars_alerts_20251118_205109.csv,outputs\kpi\uwars_kpi_20251118_205109.json,outputs\dashboard\uwars_dashboard_20251118_205109.png
+2025-11-18T20:55:08Z,24,615,610,5,99.19,outputs\alerts\uwars_alerts_20251118_205508.csv,outputs\kpi\uwars_kpi_20251118_205508.json,outputs\dashboard\uwars_dashboard_20251118_205508.png

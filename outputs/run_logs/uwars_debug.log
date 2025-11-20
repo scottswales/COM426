@@ -1,0 +1,155 @@
+2025-11-18 18:35:03,309 [INFO] === UWARS pipeline starting ===
+2025-11-18 18:35:03,309 [INFO] Master path: Military Units-2025-11-03T131414.csv
+2025-11-18 18:35:03,309 [INFO] Sightings path: sightings.csv
+2025-11-18 18:35:03,310 [INFO] Output directory: outputs
+2025-11-18 18:35:03,310 [INFO] SQLite DB path: uwars.db
+2025-11-18 18:35:03,310 [INFO] Threshold (hours): 24
+2025-11-18 18:35:03,310 [INFO] Loading master registry from Military Units-2025-11-03T131414.csv
+2025-11-18 19:01:31,232 [INFO] === UWARS pipeline starting ===
+2025-11-18 19:01:31,233 [INFO] Master path: Military Units-2025-11-03T131414.csv
+2025-11-18 19:01:31,233 [INFO] Sightings path: sightings.csv
+2025-11-18 19:01:31,233 [INFO] Output directory: outputs
+2025-11-18 19:01:31,233 [INFO] SQLite DB path: uwars.db
+2025-11-18 19:01:31,233 [INFO] Threshold (hours): 24
+2025-11-18 19:01:31,233 [INFO] Loading master registry from Military Units-2025-11-03T131414.csv
+2025-11-18 19:03:29,119 [INFO] === UWARS pipeline starting ===
+2025-11-18 19:03:29,120 [INFO] Master path: ..\data\Military Units-2025-11-03T131414.csv
+2025-11-18 19:03:29,120 [INFO] Sightings path: ..\data\sightings.csv
+2025-11-18 19:03:29,120 [INFO] Output directory: outputs
+2025-11-18 19:03:29,120 [INFO] SQLite DB path: uwars.db
+2025-11-18 19:03:29,120 [INFO] Threshold (hours): 24
+2025-11-18 19:03:29,120 [INFO] Loading master registry from ..\data\Military Units-2025-11-03T131414.csv
+2025-11-18 19:06:05,953 [INFO] === UWARS pipeline starting ===
+2025-11-18 19:06:05,953 [INFO] Master path: ..\data\master_registry.csv
+2025-11-18 19:06:05,953 [INFO] Sightings path: ..\data\sightings.csv
+2025-11-18 19:06:05,954 [INFO] Output directory: outputs
+2025-11-18 19:06:05,954 [INFO] SQLite DB path: uwars.db
+2025-11-18 19:06:05,954 [INFO] Threshold (hours): 24
+2025-11-18 19:06:05,954 [INFO] Loading master registry from ..\data\master_registry.csv
+2025-11-18 19:06:05,983 [WARNING] Dropped 3 rows with missing Position Date in master registry.
+2025-11-18 19:06:05,983 [INFO] Loading sightings from ..\data\sightings.csv
+2025-11-18 19:10:44,280 [INFO] === UWARS pipeline starting ===
+2025-11-18 19:10:44,281 [INFO] Master path: ..\data\master_registry.csv
+2025-11-18 19:10:44,281 [INFO] Sightings path: ..\data\sightings.csv
+2025-11-18 19:10:44,281 [INFO] Output directory: outputs
+2025-11-18 19:10:44,281 [INFO] SQLite DB path: uwars.db
+2025-11-18 19:10:44,281 [INFO] Threshold (hours): 24
+2025-11-18 19:10:44,282 [INFO] Loading master registry from ..\data\master_registry.csv
+2025-11-18 19:10:44,310 [WARNING] Dropped 3 rows with missing Position Date in master registry.
+2025-11-18 19:10:44,310 [INFO] Loading sightings from ..\data\sightings.csv
+2025-11-18 19:10:44,313 [INFO] Validating data quality...
+2025-11-18 19:10:44,316 [WARNING] 23 rows in master missing MMSI – these will be excluded from matching.
+2025-11-18 19:10:44,317 [INFO] Detecting unseen vessels using threshold of 24 hours.
+2025-11-18 19:10:44,328 [INFO] KPI summary: {'run_timestamp': '2025-11-18T19:10:44Z', 'threshold_hours': 24, 'total_vessels': 615, 'unseen_vessels': 608, 'seen_vessels': 7, 'unseen_percentage': 98.86}
+2025-11-18 19:10:44,339 [INFO] Saved alerts CSV to outputs\alerts\uwars_alerts_20251118_191044.csv
+2025-11-18 19:10:44,340 [INFO] Saved KPI JSON to outputs\kpi\uwars_kpi_20251118_191044.json
+2025-11-18 19:10:46,682 [INFO] Saved dashboard PNG to outputs\dashboard\uwars_dashboard_20251118_191044.png
+2025-11-18 19:10:46,685 [INFO] Appended run log entry to outputs\run_logs\uwars_run_log.csv
+2025-11-18 19:10:46,687 [INFO] Writing data to SQLite database at uwars.db
+2025-11-18 19:10:46,732 [INFO] === UWARS pipeline complete ===
+2025-11-18 19:23:27,722 [INFO] === UWARS pipeline starting ===
+2025-11-18 19:23:27,723 [INFO] Master path: ..\data\master_registry.csv
+2025-11-18 19:23:27,723 [INFO] Sightings path: ..\data\sightings.csv
+2025-11-18 19:23:27,723 [INFO] Output directory: outputs
+2025-11-18 19:23:27,723 [INFO] SQLite DB path: uwars.db
+2025-11-18 19:23:27,723 [INFO] Threshold (hours): 24
+2025-11-18 19:23:27,723 [INFO] Loading master registry from ..\data\master_registry.csv
+2025-11-18 19:23:27,754 [WARNING] Dropped 3 rows with missing Position Date in master registry.
+2025-11-18 19:23:27,755 [INFO] Loading sightings from ..\data\sightings.csv
+2025-11-18 20:21:27,675 [INFO] === UWARS pipeline starting ===
+2025-11-18 20:21:27,676 [INFO] Master path: ..\data\master_registry.csv
+2025-11-18 20:21:27,676 [INFO] Sightings path: ..\data\sightings.csv
+2025-11-18 20:21:27,676 [INFO] Output directory: outputs
+2025-11-18 20:21:27,676 [INFO] SQLite DB path: uwars.db
+2025-11-18 20:21:27,676 [INFO] Threshold (hours): 24
+2025-11-18 20:21:27,676 [INFO] Loading master registry from ..\data\master_registry.csv
+2025-11-18 20:21:27,712 [WARNING] Dropped 3 rows with missing Position Date in master registry.
+2025-11-18 20:21:27,712 [INFO] Loading sightings from ..\data\sightings.csv
+2025-11-18 20:22:10,129 [INFO] === UWARS pipeline starting ===
+2025-11-18 20:22:10,131 [INFO] Master path: ..\data\master_registry.csv
+2025-11-18 20:22:10,131 [INFO] Sightings path: ..\data\sightings.csv
+2025-11-18 20:22:10,131 [INFO] Output directory: outputs
+2025-11-18 20:22:10,131 [INFO] SQLite DB path: uwars.db
+2025-11-18 20:22:10,131 [INFO] Threshold (hours): 24
+2025-11-18 20:22:10,131 [INFO] Loading master registry from ..\data\master_registry.csv
+2025-11-18 20:22:10,160 [WARNING] Dropped 3 rows with missing Position Date in master registry.
+2025-11-18 20:22:10,160 [INFO] Loading sightings from ..\data\sightings.csv
+2025-11-18 20:35:08,226 [INFO] === UWARS pipeline starting ===
+2025-11-18 20:35:08,227 [INFO] Master path: ..\data\master_registry.csv
+2025-11-18 20:35:08,227 [INFO] Sightings path: ..\data\sightings.csv
+2025-11-18 20:35:08,229 [INFO] Output directory: outputs
+2025-11-18 20:35:08,229 [INFO] SQLite DB path: uwars.db
+2025-11-18 20:35:08,229 [INFO] Threshold (hours): 24
+2025-11-18 20:35:08,229 [INFO] Loading master registry from ..\data\master_registry.csv
+2025-11-18 20:35:08,259 [WARNING] Dropped 3 rows with missing Position Date in master registry.
+2025-11-18 20:35:08,260 [INFO] Loading sightings from ..\data\sightings.csv
+2025-11-18 20:36:09,498 [INFO] === UWARS pipeline starting ===
+2025-11-18 20:36:09,500 [INFO] Master path: ..\data\master_registry.csv
+2025-11-18 20:36:09,500 [INFO] Sightings path: ..\data\sightings.csv
+2025-11-18 20:36:09,500 [INFO] Output directory: outputs
+2025-11-18 20:36:09,500 [INFO] SQLite DB path: uwars.db
+2025-11-18 20:36:09,500 [INFO] Threshold (hours): 24
+2025-11-18 20:36:09,500 [INFO] Loading master registry from ..\data\master_registry.csv
+2025-11-18 20:36:09,548 [WARNING] Dropped 3 rows with missing Position Date in master registry.
+2025-11-18 20:36:09,548 [INFO] Loading sightings from ..\data\sightings.csv
+2025-11-18 20:38:08,804 [INFO] === UWARS pipeline starting ===
+2025-11-18 20:38:08,806 [INFO] Master path: ..\data\master_registry.csv
+2025-11-18 20:38:08,806 [INFO] Sightings path: ..\data\sightings.csv
+2025-11-18 20:38:08,806 [INFO] Output directory: outputs
+2025-11-18 20:38:08,806 [INFO] SQLite DB path: uwars.db
+2025-11-18 20:38:08,806 [INFO] Threshold (hours): 24
+2025-11-18 20:38:08,806 [INFO] Loading master registry from ..\data\master_registry.csv
+2025-11-18 20:38:08,833 [WARNING] Dropped 3 rows with missing Position Date in master registry.
+2025-11-18 20:38:08,833 [INFO] Loading sightings from ..\data\sightings.csv
+2025-11-18 20:39:40,570 [INFO] === UWARS pipeline starting ===
+2025-11-18 20:39:40,570 [INFO] Master path: ..\data\master_registry.csv
+2025-11-18 20:39:40,571 [INFO] Sightings path: ..\data\sightings_clean.csv
+2025-11-18 20:39:40,571 [INFO] Output directory: outputs
+2025-11-18 20:39:40,571 [INFO] SQLite DB path: uwars.db
+2025-11-18 20:39:40,571 [INFO] Threshold (hours): 24
+2025-11-18 20:39:40,571 [INFO] Loading master registry from ..\data\master_registry.csv
+2025-11-18 20:39:40,599 [WARNING] Dropped 3 rows with missing Position Date in master registry.
+2025-11-18 20:39:40,599 [INFO] Loading sightings from ..\data\sightings_clean.csv
+2025-11-18 20:41:55,374 [INFO] === UWARS pipeline starting ===
+2025-11-18 20:41:55,374 [INFO] Master path: ..\data\master_registry.csv
+2025-11-18 20:41:55,375 [INFO] Sightings path: ..\data\sightings_clean.csv
+2025-11-18 20:41:55,375 [INFO] Output directory: outputs
+2025-11-18 20:41:55,375 [INFO] SQLite DB path: uwars.db
+2025-11-18 20:41:55,375 [INFO] Threshold (hours): 24
+2025-11-18 20:41:55,375 [INFO] Loading master registry from ..\data\master_registry.csv
+2025-11-18 20:41:55,406 [WARNING] Dropped 3 rows with missing Position Date in master registry.
+2025-11-18 20:41:55,406 [INFO] Loading sightings from ..\data\sightings_clean.csv
+2025-11-18 20:51:09,472 [INFO] === UWARS pipeline starting ===
+2025-11-18 20:51:09,473 [INFO] Master path: ..\data\master_registry.csv
+2025-11-18 20:51:09,473 [INFO] Sightings path: ..\data\sightings_clean.csv
+2025-11-18 20:51:09,473 [INFO] Loading master registry from ..\data\master_registry.csv
+2025-11-18 20:51:09,489 [WARNING] Dropped 3 rows with missing Position Date in master registry.
+2025-11-18 20:51:09,489 [INFO] Loading sightings from ..\data\sightings_clean.csv
+2025-11-18 20:51:09,518 [INFO] Validating data quality...
+2025-11-18 20:51:09,521 [INFO] Multiple sightings for some MMSIs – will use latest ObsTime per vessel.
+2025-11-18 20:51:09,521 [WARNING] 23 rows in master missing MMSI – these will be excluded.
+2025-11-18 20:51:09,521 [WARNING] 6 rows in sightings missing MMSI – ignored.
+2025-11-18 20:51:09,522 [INFO] Detecting unseen vessels using threshold 24h
+2025-11-18 20:51:09,539 [INFO] KPI summary: {'run_timestamp': '2025-11-18T20:51:09Z', 'threshold_hours': 24, 'total_vessels': 615, 'unseen_vessels': 610, 'seen_vessels': 5, 'unseen_percentage': 99.19}
+2025-11-18 20:51:09,549 [INFO] Saved alerts CSV to outputs\alerts\uwars_alerts_20251118_205109.csv
+2025-11-18 20:51:09,550 [INFO] Saved KPI JSON to outputs\kpi\uwars_kpi_20251118_205109.json
+2025-11-18 20:51:10,338 [INFO] Saved dashboard PNG to outputs\dashboard\uwars_dashboard_20251118_205109.png
+2025-11-18 20:51:10,341 [INFO] Appended run log entry to outputs\run_logs\uwars_run_log.csv
+2025-11-18 20:55:08,563 [INFO] === UWARS pipeline starting ===
+2025-11-18 20:55:08,564 [INFO] Master path: ..\data\master_registry.csv
+2025-11-18 20:55:08,564 [INFO] Sightings path: ..\data\sightings_clean.csv
+2025-11-18 20:55:08,564 [INFO] Loading master registry from ..\data\master_registry.csv
+2025-11-18 20:55:08,593 [WARNING] Dropped 3 rows with missing Position Date in master registry.
+2025-11-18 20:55:08,593 [INFO] Loading sightings from ..\data\sightings_clean.csv
+2025-11-18 20:55:08,598 [INFO] Validating data quality...
+2025-11-18 20:55:08,601 [INFO] Multiple sightings for some MMSIs – will use latest ObsTime per vessel.
+2025-11-18 20:55:08,601 [WARNING] 23 rows in master missing MMSI – these will be excluded.
+2025-11-18 20:55:08,602 [WARNING] 6 rows in sightings missing MMSI – ignored.
+2025-11-18 20:55:08,603 [INFO] Detecting unseen vessels using threshold 24h
+2025-11-18 20:55:08,613 [INFO] KPI summary: {'run_timestamp': '2025-11-18T20:55:08Z', 'threshold_hours': 24, 'total_vessels': 615, 'unseen_vessels': 610, 'seen_vessels': 5, 'unseen_percentage': 99.19}
+2025-11-18 20:55:08,623 [INFO] Saved alerts CSV to outputs\alerts\uwars_alerts_20251118_205508.csv
+2025-11-18 20:55:08,626 [INFO] Saved KPI JSON to outputs\kpi\uwars_kpi_20251118_205508.json
+2025-11-18 20:55:09,305 [INFO] Saved dashboard PNG to outputs\dashboard\uwars_dashboard_20251118_205508.png
+2025-11-18 20:55:09,309 [INFO] Appended run log entry to outputs\run_logs\uwars_run_log.csv
+2025-11-18 20:55:09,310 [INFO] Writing data to SQLite database at uwars.db
+2025-11-18 20:55:09,363 [INFO] === UWARS pipeline complete ===
